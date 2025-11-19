@@ -1,0 +1,56 @@
+﻿@model IEnumerable<MiPortafolioMVC.Models.Certificacion>
+
+@{
+    ViewData["Title"] = "Certificaciones";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1><i class="bi bi-award-fill"></i> @ViewData["Title"]</h1>
+        <a asp-action="Create" class="btn btn-success"><i class="bi bi-plus-circle"></i> Nueva Certificación</a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-warning">
+            <i class="bi bi-exclamation-triangle-fill"></i> No hay certificaciones registradas.
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var cert in Model)
+            {
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">@cert.NombreCertificacion</h5>
+                            <p class="card-text"><strong>Institución:</strong> @cert.Institucion</p>
+                            @if (cert.FechaObtencion.HasValue)
+                            {
+                                <p class="small text-muted"><i class="bi bi-calendar"></i> @cert.FechaObtencion.Value.ToString("yyyy-MM-dd")</p>
+                            }
+                            <div class="mt-auto">
+                                <a asp-action="Details" asp-route-id="@cert.CertificacionId" class="btn btn-sm btn-info"><i class="bi bi-eye"></i> Ver</a>
+                                <a asp-action="Edit" asp-route-id="@cert.CertificacionId" class="btn btn-sm btn-warning ms-2"><i class="bi bi-pencil"></i> Editar</a>
+                                <a asp-action="Delete" asp-route-id="@cert.CertificacionId" class="btn btn-sm btn-danger ms-2"><i class="bi bi-trash"></i> Eliminar</a>
+                                @if (!string.IsNullOrEmpty(cert.UrlCredencial))
+                                {
+                                    <a href="@cert.UrlCredencial" target="_blank" class="btn btn-sm btn-outline-primary ms-2"><i class="bi bi-link-45deg"></i> Ver Credencial</a>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

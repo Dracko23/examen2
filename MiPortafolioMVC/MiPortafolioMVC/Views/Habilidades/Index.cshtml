@@ -1,0 +1,84 @@
+﻿@model IEnumerable<MiPortafolioMVC.Models.Habilidad>
+
+@{
+    ViewData["Title"] = "Mis Habilidades";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1><i class="bi bi-stars"></i> @ViewData["Title"]</h1>
+        <a asp-action="Create" class="btn btn-success"><i class="bi bi-plus-circle"></i> Nueva Habilidad</a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (Model != null && Model.Any())
+    {
+        var categorias = Model.GroupBy(h => h.Categoria ?? "Otros").OrderBy(g => g.Key);
+        foreach (var grupo in categorias)
+        {
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0"><i class="bi bi-folder"></i> @grupo.Key</h4>
+                </div>
+                <div class="card-body">
+                    @foreach (var habilidad in grupo.OrderByDescending(h => h.Nivel))
+                    {
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <strong>@habilidad.Nombre</strong>
+                                <span class="badge bg-primary">@habilidad.Nivel%</span>
+                            </div>
+
+                            @{
+                                string colorBarra = habilidad.Nivel >= 80 ? "bg-success"
+                                : habilidad.Nivel >= 60 ? "bg-info"
+                                : habilidad.Nivel >= 40 ? "bg-warning"
+                                : "bg-danger";
+                            }
+                            <div class="progress" style="height:25px;">
+                                <div class="progress-bar @colorBarra progress-bar-striped progress-bar-animated"
+                                     role="progressbar" style="width: @habilidad.Nivel%;"
+                                     aria-valuenow="@habilidad.Nivel" aria-valuemin="0" aria-valuemax="100">
+                                    @habilidad.Nivel%
+                                </div>
+                            </div>
+
+                            <div class="text-end mt-1">
+                                <a asp-action="Details" asp-route-id="@habilidad.HabilidadId" class="btn btn-sm btn-outline-primary">Ver Detalles</a>
+                                <a asp-action="Edit" asp-route-id="@habilidad.HabilidadId" class="btn btn-sm btn-outline-warning ms-2">Editar</a>
+                                <a asp-action="Delete" asp-route-id="@habilidad.HabilidadId" class="btn btn-sm btn-outline-danger ms-2">Eliminar</a>
+                            </div>
+                        </div>
+
+                        @if (habilidad != grupo.Last())
+                        {
+                            <hr />
+                        }
+                    }
+                </div>
+            </div>
+        }
+
+        <div class="mt-4">
+            <h5>📊 Resumen de Habilidades:</h5>
+            <ul>
+                <li><strong>Total de habilidades:</strong> @Model.Count()</li>
+                <li><strong>Habilidades avanzadas (≥80%):</strong> @Model.Count(h => h.Nivel >= 80)</li>
+                <li><strong>Habilidades intermedias (60-79%):</strong> @Model.Count(h => h.Nivel >= 60 && h.Nivel < 80)</li>
+                <li><strong>Nivel promedio:</strong> @Model.Average(h => h.Nivel).ToString("F1")%</li>
+            </ul>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">
+            <i class="bi bi-exclamation-triangle"></i> No hay habilidades registradas.
+        </div>
+    }
+</div>
+
+

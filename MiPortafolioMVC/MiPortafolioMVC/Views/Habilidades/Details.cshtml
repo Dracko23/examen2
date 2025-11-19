@@ -1,0 +1,87 @@
+﻿@model MiPortafolioMVC.Models.Habilidad
+
+@{
+    ViewData["Title"] = "Detalle de Habilidad";
+}
+
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Inicio</a></li>
+            <li class="breadcrumb-item"><a asp-action="Index">Habilidades</a></li>
+            <li class="breadcrumb-item active" aria-current="page">@Model.Nombre</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <div class="card shadow-lg">
+                <div class="card-header bg-primary text-white text-center">
+                    <h2><i class="bi bi-star-fill"></i> @Model.Nombre</h2>
+                </div>
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <div class="display-1 text-primary">@Model.Nivel<small class="fs-3">%</small></div>
+                        <p class="text-muted">Nivel de competencia</p>
+                    </div>
+
+                    <div class="progress mb-4" style="height: 40px;">
+                        @{
+                            string colorBarra = Model.Nivel >= 80 ? "bg-success"
+                            : Model.Nivel >= 60 ? "bg-info"
+                            : Model.Nivel >= 40 ? "bg-warning"
+                            : "bg-danger";
+                            string nivelTexto = Model.Nivel >= 80 ? "Avanzado"
+                            : Model.Nivel >= 60 ? "Intermedio"
+                            : Model.Nivel >= 40 ? "Básico"
+                            : "Principiante";
+                        }
+                        <div class="progress-bar @colorBarra progress-bar-striped progress-bar-animated"
+                             role="progressbar" style="width: @Model.Nivel%;" aria-valuenow="@Model.Nivel" aria-valuemin="0" aria-valuemax="100">
+                            <strong style="font-size:1.2rem;">@nivelTexto</strong>
+                        </div>
+                    </div>
+
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <th width="30%" class="table-light"><i class="bi bi-hash"></i> ID:</th>
+                                <td>@Model.HabilidadId</td>
+                            </tr>
+                            <tr>
+                                <th class="table-light"><i class="bi bi-tag"></i> Nombre:</th>
+                                <td><strong>@Model.Nombre</strong></td>
+                            </tr>
+                            <tr>
+                                <th class="table-light"><i class="bi bi-speedometer2"></i> Nivel:</th>
+                                <td><span class="badge @colorBarra" style="font-size:1rem;">@Model.Nivel% - @nivelTexto</span></td>
+                            </tr>
+                            <tr>
+                                <th class="table-light"><i class="bi bi-folder"></i> Categoría:</th>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(Model.Categoria))
+                                    {
+                                        <span class="badge bg-secondary">@Model.Categoria</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Sin categoría</span>
+                                    }
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="alert alert-info mt-3">
+                        <strong>💡 Información:</strong> Esta habilidad está clasificada como <strong>@nivelTexto</strong> en la categoría de <strong>@(Model.Categoria ?? "Otros")</strong>.
+                    </div>
+                </div>
+                <div class="card-footer text-center">
+                    <a asp-action="Index" class="btn btn-primary"><i class="bi bi-arrow-left"></i> Volver a la Lista</a>
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary"><i class="bi bi-house"></i> Ir al Inicio</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,93 @@
+﻿@model MiPortafolioMVC.Models.Proyecto
+
+@{
+    ViewData["Title"] = "Crear Proyecto";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h2><i class="bi bi-plus-circle"></i> @ViewData["Title"]</h2>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Create" method="post">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Titulo" class="form-label"></label>
+                            <input asp-for="Titulo" class="form-control" placeholder="Ej: Sistema de Ventas" />
+                            <span asp-validation-for="Titulo" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Descripcion" class="form-label"></label>
+                            <textarea asp-for="Descripcion" class="form-control" rows="4" placeholder="Describe tu proyecto..."></textarea>
+                            <span asp-validation-for="Descripcion" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Tecnologias" class="form-label"></label>
+                            <input asp-for="Tecnologias" class="form-control" placeholder="Ej: ASP.NET Core, PostgreSQL, Bootstrap" />
+                            <span asp-validation-for="Tecnologias" class="text-danger"></span>
+                            <small class="form-text text-muted">Separa las tecnologías con comas</small>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="UrlImagen" class="form-label"></label>
+                                <input asp-for="UrlImagen" class="form-control" placeholder="https://ejemplo.com/imagen.jpg o nombrearchivo.jpg" />
+                                <span asp-validation-for="UrlImagen" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="FechaCreacion" class="form-label"></label>
+                                <input asp-for="FechaCreacion" class="form-control" type="date" />
+                                <span asp-validation-for="FechaCreacion" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="UrlDemo" class="form-label"></label>
+                                <input asp-for="UrlDemo" class="form-control" placeholder="https://demo.ejemplo.com" />
+                                <span asp-validation-for="UrlDemo" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="UrlGithub" class="form-label"></label>
+                                <input asp-for="UrlGithub" class="form-control" placeholder="https://github.com/usuario/proyecto" />
+                                <span asp-validation-for="UrlGithub" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="alert alert-info">
+                            <i class="bi bi-info-circle"></i> Campos opcionales pueden dejarse en blanco
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Index" class="btn btn-secondary"><i class="bi bi-x-circle"></i> Cancelar</a>
+                            <button type="submit" class="btn btn-success"><i class="bi bi-save"></i> Guardar Proyecto</button>
+                        </div>
+
+
+
+
+                        <div class="mb-3">
+                            <label asp-for="CategoriaId" class="form-label"></label>
+                            <select asp-for="CategoriaId" asp-items="ViewBag.Categorias" class="form-select">
+                                <option value="">-- Sin categoría --</option>
+                            </select>
+                            <span asp-validation-for="CategoriaId" class="text-danger"></span>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

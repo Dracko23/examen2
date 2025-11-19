@@ -1,0 +1,111 @@
+﻿@model IEnumerable<MiPortafolioMVC.Models.Proyecto>
+
+@{
+    ViewData["Title"] = "Proyectos";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1>Proyectos</h1>
+        <a asp-action="Create" class="btn btn-primary">Crear nuevo proyecto</a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-warning">No hay proyectos registrados.</div>
+    }
+    else
+    {
+        <div class="row g-3">
+            @foreach (var p in Model)
+            {
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+
+                        @* Imagen SOLO desde carpeta /images *@
+                        @{
+                            string localDefault = Url.Content("~/images/mi_foto1.jpej"); // pon una imagen por defecto aquí
+                            string imgSrc;
+
+                            if (!string.IsNullOrWhiteSpace(p.UrlImagen))
+                            {
+                                imgSrc = Url.Content("~/images/" + p.UrlImagen);
+                            }
+                            else
+                            {
+                                imgSrc = localDefault;
+                            }
+                        }
+
+                        <img src="@imgSrc" class="card-img-top" style="height:180px; object-fit:cover;" alt="@p.Titulo" />
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">@p.Titulo</h5>
+
+                            <p class="card-text text-muted small mb-2">
+                                @if (!string.IsNullOrWhiteSpace(p.Categoria?.Nombre))
+                                {
+                                    <span class="badge bg-secondary me-2">@p.Categoria.Nombre</span>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(p.Tecnologias))
+                                {
+                                    <small>@p.Tecnologias</small>
+                                }
+                            </p>
+
+                            <p class="card-text">
+                                @{
+                                    var desc = p.Descripcion ?? "";
+                                    if (desc.Length > 120)
+                                    {
+                                        @desc.Substring(0, 120)
+                                        ;
+                                        <text>...</text>
+                                        ;
+                                    }
+                                    else
+                                    {
+                                        @desc
+                                        ;
+                                    }
+                                }
+                            </p>
+
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">@p.FechaCreacion?.ToString("yyyy-MM-dd")</small>
+
+                                    <div class="btn-group">
+                                        <a asp-action="Details" asp-route-id="@p.ProyectoId" class="btn btn-sm btn-info">Ver</a>
+                                        <a asp-action="Edit" asp-route-id="@p.ProyectoId" class="btn btn-sm btn-warning">Editar</a>
+                                        <a asp-action="Delete" asp-route-id="@p.ProyectoId" class="btn btn-sm btn-danger"
+                                           onclick="return confirm('¿Estás seguro que deseas eliminar este proyecto?');">
+                                            Eliminar
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="card-footer text-end">
+                            @if (p.Activo)
+                            {
+                                <span class="badge bg-success">Activo</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Inactivo</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

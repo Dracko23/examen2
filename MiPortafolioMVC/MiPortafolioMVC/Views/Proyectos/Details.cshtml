@@ -1,0 +1,72 @@
+﻿@model MiPortafolioMVC.Models.Proyecto
+
+@{
+    ViewData["Title"] = "Detalles del Proyecto";
+}
+
+<h1 class="mb-4">Detalles del Proyecto</h1>
+
+<div class="row">
+    <div class="col-md-8">
+
+        <dl class="row">
+
+            <dt class="col-sm-3">Título</dt>
+            <dd class="col-sm-9">@Model.Titulo</dd>
+
+            <dt class="col-sm-3">Descripción</dt>
+            <dd class="col-sm-9">@Model.Descripcion</dd>
+
+            <dt class="col-sm-3">Tecnologías</dt>
+            <dd class="col-sm-9">@Model.Tecnologias</dd>
+
+            <dt class="col-sm-3">Categoría</dt>
+            <dd class="col-sm-9">
+                @(
+                                Model.Categoria != null
+                                ? Model.Categoria.Nombre
+                                : "Sin categoría"
+                                )
+            </dd>
+
+            <dt class="col-sm-3">Fecha</dt>
+            <dd class="col-sm-9">@Model.FechaCreacion?.ToString("yyyy-MM-dd")</dd>
+
+            <dt class="col-sm-3">Activo</dt>
+            <dd class="col-sm-9">
+                @if (Model.Activo)
+                {
+                    <span class="badge bg-success">Activo</span>
+                }
+                else
+                {
+                    <span class="badge bg-secondary">Inactivo</span>
+                }
+            </dd>
+
+        </dl>
+    </div>
+
+    <div class="col-md-4">
+        @if (!string.IsNullOrWhiteSpace(Model.UrlImagen))
+        {
+            <img src="@(Model.UrlImagen.StartsWith("http")
+                                          ? Model.UrlImagen
+                                          : Url.Content("~/images/" + Model.UrlImagen))"
+             alt="@Model.Titulo"
+             class="img-fluid rounded shadow"
+             style="max-height: 260px; object-fit: cover;" />
+                }
+        else
+        {
+            <div class="alert alert-warning text-center">
+                No hay imagen disponible.
+            </div>
+        }
+    </div>
+</div>
+
+<div class="mt-4">
+    <a asp-action="Edit" asp-route-id="@Model.ProyectoId" class="btn btn-warning">Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>

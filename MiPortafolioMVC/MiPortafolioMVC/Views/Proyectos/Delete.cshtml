@@ -1,0 +1,73 @@
+﻿@model MiPortafolioMVC.Models.Proyecto
+
+@{
+    ViewData["Title"] = "Eliminar Proyecto";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h2><i class="bi bi-exclamation-triangle"></i> @ViewData["Title"]</h2>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-danger">
+                        <h4><i class="bi bi-exclamation-octagon"></i> ¡Advertencia!</h4>
+                        <p>¿Estás seguro de que deseas eliminar este proyecto? Esta acción no se puede deshacer.</p>
+                    </div>
+
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h4 class="card-title text-danger">@Model.Titulo</h4>
+
+                            @if (!string.IsNullOrEmpty(Model.UrlImagen))
+                            {
+                                <img src="@(Model.UrlImagen.StartsWith("http") ? Model.UrlImagen : Url.Content("~/images/" + Model.UrlImagen))" class="img-fluid rounded mb-3" alt="@Model.Titulo" style="max-height:300px;object-fit:cover;" />
+                            }
+
+                            <dl class="row">
+                                <dt class="col-sm-3">Descripción:</dt>
+                                <dd class="col-sm-9">@Model.Descripcion</dd>
+
+                                <dt class="col-sm-3">Tecnologías:</dt>
+                                <dd class="col-sm-9">@Model.Tecnologias</dd>
+
+                                @if (Model.FechaCreacion != null)
+                                {
+                                    <dt class="col-sm-3">Fecha de Creación:</dt>
+                                    <dd class="col-sm-9">@Model.FechaCreacion.Value.ToString("dd/MM/yyyy")</dd>
+                                }
+
+                                @if (!string.IsNullOrEmpty(Model.UrlDemo))
+                                {
+                                    <dt class="col-sm-3">Demo:</dt>
+                                    <dd class="col-sm-9"><a href="@Model.UrlDemo" target="_blank">@Model.UrlDemo</a></dd>
+                                }
+
+                                @if (!string.IsNullOrEmpty(Model.UrlGithub))
+                                {
+                                    <dt class="col-sm-3">GitHub:</dt>
+                                    <dd class="col-sm-9"><a href="@Model.UrlGithub" target="_blank">@Model.UrlGithub</a></dd>
+                                }
+
+                                <dt class="col-sm-3">Estado:</dt>
+                                <dd class="col-sm-9">@if (Model.Activo) { <span class="badge bg-success">Activo</span> } else { <span class="badge bg-secondary">Inactivo</span> }</dd>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <form asp-action="Delete" method="post">
+                        <input type="hidden" asp-for="ProyectoId" />
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Index" class="btn btn-secondary btn-lg"><i class="bi bi-x-circle"></i> Cancelar</a>
+                            <button type="submit" class="btn btn-danger btn-lg"><i class="bi bi-trash"></i> Confirmar Eliminación</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

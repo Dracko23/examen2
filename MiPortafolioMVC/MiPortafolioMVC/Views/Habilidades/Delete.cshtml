@@ -1,0 +1,39 @@
+﻿@model MiPortafolioMVC.Models.Habilidad
+
+@{
+    ViewData["Title"] = "Eliminar Habilidad";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white"><h2><i class="bi bi-exclamation-triangle"></i> @ViewData["Title"]</h2></div>
+                <div class="card-body">
+                    <div class="alert alert-danger">
+                        <h4>¡Advertencia!</h4>
+                        <p>¿Estás seguro que quieres eliminar la habilidad <strong>@Model.Nombre</strong>?</p>
+                    </div>
+
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr><th>ID</th><td>@Model.HabilidadId</td></tr>
+                            <tr><th>Nombre</th><td>@Model.Nombre</td></tr>
+                            <tr><th>Nivel</th><td>@Model.Nivel%</td></tr>
+                            <tr><th>Categoria</th><td>@Model.Categoria</td></tr>
+                        </tbody>
+                    </table>
+
+                    <form asp-action="Delete" method="post">
+                        <input type="hidden" asp-for="HabilidadId" />
+                        <div class="d-flex justify-content-end gap-2">
+                            <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+                            <button type="submit" class="btn btn-danger">Confirmar Eliminación</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

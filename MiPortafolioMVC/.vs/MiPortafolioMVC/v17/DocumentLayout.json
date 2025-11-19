@@ -1,0 +1,689 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\proyectos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\proyectos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\proyectos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\proyectos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\habilidades\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\habilidades\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\contactform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\contactform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\proyectoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\proyectoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\habilidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\habilidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\certificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\certificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\proyectos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\proyectos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\certificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\certificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\habilidades\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\habilidades\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\certificaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\certificaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\certificaciones\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\certificaciones\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\proyectos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\proyectos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\proyectos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\proyectos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\habilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\habilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\wwwroot\\images\\sistema_ventas.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\wwwroot\\images\\sistema_ventas.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\certificaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\certificaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\certificaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\certificaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\certificaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\certificaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\habilidades\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\habilidades\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\habilidades\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\habilidades\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\habilidades\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\habilidades\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\views\\home\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\views\\home\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|c:\\users\\dracko\\desktop\\tarea\\portafolio-cruds completos\\miportafoliomvc\\miportafoliomvc\\miportafoliomvc\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{94B62FA0-296C-4566-BE8C-26F46F05F627}|MiPortafolioMVC\\MiPortafolioMVC.csproj|solutionrelative:miportafoliomvc\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T00:10:49.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactForm.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ContactForm.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\ContactForm.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ContactForm.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\ContactForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:11:20.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Habilidades\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Habilidades\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:26:47.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Proyectos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Proyectos\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T14:31:39.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:43:28.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Proyectos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Edit.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Proyectos\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T03:19:28.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:09:47.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProyectosController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\ProyectosController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\ProyectosController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\ProyectosController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\ProyectosController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:25:55.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:40:09.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HabilidadesController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\HabilidadesController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\HabilidadesController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\HabilidadesController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\HabilidadesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwHkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:22:52.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:13:28.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Proyecto.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Proyecto.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\Proyecto.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Proyecto.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\Proyecto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA0wCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:19:27.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CertificacionesController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\CertificacionesController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\CertificacionesController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\CertificacionesController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\CertificacionesController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAowIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:16:12.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T00:03:10.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:23:01.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Program.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Program.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:23:27.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T00:11:30.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T00:11:27.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Certificacion.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Certificacion.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\Certificacion.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Certificacion.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\Certificacion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:13:49.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\ContactMessage.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\ContactMessage.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\ContactMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:11:51.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T00:06:10.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Certificaciones\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Delete.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Certificaciones\\Delete.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:21:57.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Create.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Proyectos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Create.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Proyectos\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T03:18:59.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Proyectos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Delete.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Proyectos\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T03:20:19.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Details.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Proyectos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Proyectos\\Details.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Proyectos\\Details.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T03:47:31.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Create.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Certificaciones\\Create.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Create.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Certificaciones\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:21:01.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Create.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Habilidades\\Create.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Create.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Habilidades\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:31:02.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\appsettings.json",
+              "RelativeToolTip": "MiPortafolioMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T14:17:05.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\appsettings.Development.json",
+              "RelativeToolTip": "MiPortafolioMVC\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T23:34:17.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Habilidad.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Habilidad.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\Habilidad.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Habilidad.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\Habilidad.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:19:50.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "sistema_ventas.jpg -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Bitmap [800x534, 24 bits, JPG]",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\wwwroot\\images\\sistema_ventas.jpg",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\wwwroot\\images\\sistema_ventas.jpg",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\wwwroot\\images\\sistema_ventas.jpg -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Bitmap [800x534, 24 bits, JPG]",
+              "RelativeToolTip": "MiPortafolioMVC\\wwwroot\\images\\sistema_ventas.jpg -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Bitmap [800x534, 24 bits, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-17T19:02:04.553Z",
+              "EditorCaption": " -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Bitmap [800x534, 24 bits, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:06:07.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Certificaciones\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Edit.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Certificaciones\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:21:28.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Details.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Certificaciones\\Details.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Details.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Certificaciones\\Details.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:20:31.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Certificaciones\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Certificaciones\\Index.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Certificaciones\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:20:05.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Models\\Categoria.cs",
+              "RelativeToolTip": "MiPortafolioMVC\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:28:38.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Details.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Habilidades\\Details.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Details.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Habilidades\\Details.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAUwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:28:49.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Habilidades\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Edit.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Habilidades\\Edit.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:32:52.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Habilidades\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Habilidades\\Delete.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Habilidades\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:34:33.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "jquery.validate.unobtrusive.js",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "RelativeToolTip": "MiPortafolioMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-12T15:01:08.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Contacto.cshtml",
+              "DocumentMoniker": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Home\\Contacto.cshtml",
+              "RelativeDocumentMoniker": "MiPortafolioMVC\\Views\\Home\\Contacto.cshtml",
+              "ToolTip": "C:\\Users\\dracko\\Desktop\\tarea\\PORTAFOLIO-CRUDS COMPLETOS\\MiPortafolioMVC\\MiPortafolioMVC\\MiPortafolioMVC\\Views\\Home\\Contacto.cshtml",
+              "RelativeToolTip": "MiPortafolioMVC\\Views\\Home\\Contacto.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T15:15:35.36Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
